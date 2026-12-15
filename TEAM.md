@@ -1,6 +1,6 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm: Chu Thị Anh (làm cá nhân)
+- Tên nhóm: Chử Thị Ánh (làm cá nhân)
 - Mã nhóm (ghi giống hệt trong `TEAM.txt`): CHUTHIANH
 
 > Bài làm **cá nhân**: một người giữ cả 5 vai. Mỗi vai một dòng để `run.py check CP0` / `submit-check` đọc được;
@@ -8,9 +8,9 @@
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| Chu Thị Anh | 202603360 | P1, P3 | `starter/contracts.py`, `starter/attribution.py` |
-| Chu Thị Anh | 202603360 | P2, P5 | `starter/full_chain.py`, `starter/compare.py`, `starter/readiness.py`, hồ sơ và demo |
-| Chu Thị Anh | 202603360 | P4 | `product/*.py` (sửa B1–B5 và ca biên) |
+| Chử Thị Ánh | 202603360 | P1, P3 | `starter/contracts.py`, `starter/attribution.py` |
+| Chử Thị Ánh | 202603360 | P2, P5 | `starter/full_chain.py`, `starter/compare.py`, `starter/readiness.py`, hồ sơ và demo |
+| Chử Thị Ánh | 202603360 | P4 | `product/*.py` (sửa B1–B5 và ca biên) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Day 28 Track 3 · C-M3
 
-- **Tên nhóm / mã nhóm:** Chu Thị Anh (làm cá nhân) / `CHUTHIANH`
+- **Tên nhóm / mã nhóm:** Chử Thị Ánh (làm cá nhân) / `CHUTHIANH`
 - **Lớp (L3/L4):** L3
 - **Manifest (8 ký tự đầu của sha256):** `75b7e689` (40 ca, seed 11/22/33)
 

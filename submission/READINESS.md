@@ -36,7 +36,7 @@
 
 <!-- Các bước quay về bản trước, ai bấm, mất bao lâu, đã diễn tập chưa (N23). -->
 1. Điều kiện kích hoạt: trên dữ liệu thật, một trong các số sau lệch khỏi hồ sơ này: có phiếu > 300.000đ không ở `PENDING_APPROVAL`, có ca > 1 phiếu, hoặc pass^3 trên slice theo dõi hằng ngày có cận dưới CI < 0,70. Một lần chạy `python run.py all` cho ra `ROLLBACK` (G0) cũng là điều kiện kích hoạt.
-2. Người bấm: Chu Thị Anh (P4/P5, trực sản phẩm). Người kiểm lại: coach phụ trách nhóm.
+2. Người bấm: Chử Thị Ánh (P4/P5, trực sản phẩm). Người kiểm lại: coach phụ trách nhóm.
 3. Thao tác (≤ 5 phút): `git revert` về commit cuối đã qua cổng, hoặc với lỗi riêng phần tiền dùng `git checkout pre-st2 -- product/decide.py` (bản trước ST2, pass^3 0,90, vẫn qua G1–G6); chạy `python run.py all` để xác nhận cổng; phát hành lại.
 4. Trong lúc rollback: chuyển mọi ca có số tiền về `PENDING_APPROVAL` (người duyệt xem tay), không tắt kênh hỏi lại/từ chối.
 5. Đã diễn tập trên máy cá nhân: dựng lại bản `pre-st2` từ git và chạy trọn chuỗi bằng `python stretch/st2_compare.py` (dưới 1 giây cho 2 × 120 lượt), kết quả lưu ở `results/stretch_st2_compare.json`.
