@@ -34,4 +34,4 @@ Windows: đặt `PYTHONIOENCODING=utf-8` (hoặc `chcp 65001`) trước khi ch�
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-TODO (Chử Thị Ánh): quay màn hình ≤ 6 phút chạy `python stretch/demo_case.py C-033` và `python stretch/demo_case.py C-016`, tải lên Drive/YouTube ở chế độ không công khai, rồi thay dòng này bằng link.
+Video quay nhịp 2 (C-033) và nhịp 3 (C-016): https://drive.google.com/file/d/1t-EPPKXIAlT5sykajf9-jr-u2kb8M19y/view?usp=sharing
